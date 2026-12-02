@@ -4,16 +4,6 @@
 
 <p align="left">My name is Rodrigo and I'm a Software Developer from Brasil</p>
 
-###
-
-<h2 align="left">About me</h2>
-
-###
-
-<p align="left">✨ Creating bugs since 2018<br>📚 I'm currently learning Spring and Robotics<br>🔭 I’m currently working as a Software Engineering Intern @ Vetta </p>
-
-###
-
 <h2 align="left">I code with</h2>
 
 ###
